@@ -1,1 +1,274 @@
-temp
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ReplyPilot AI creates safe WhatsApp replies, Instagram captions and broadcasts for small businesses." />
+  <meta name="theme-color" content="#0b0d0c" />
+  <title>ReplyPilot AI — Customer replies in seconds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="background-grid" aria-hidden="true"></div>
+
+  <section id="authView" class="auth-view">
+    <nav class="marketing-nav">
+      <a class="brand" href="#" aria-label="ReplyPilot home">
+        <span class="brand-mark">R</span>
+        <span><strong>ReplyPilot</strong><small>AI</small></span>
+      </a>
+      <a class="nav-login-link" href="#authCard">Login</a>
+    </nav>
+
+    <div class="auth-layout">
+      <div class="hero-copy">
+        <span class="hero-kicker"><i></i> BUILT FOR SMALL BUSINESSES</span>
+        <h1>Customer messages ko <span>sales-ready replies</span> mein badlo.</h1>
+        <p>WhatsApp replies, Instagram captions aur broadcast messages. Hindi, English aur Hinglish mein. Galat price ya stock invent kiye bina.</p>
+        <div class="hero-points">
+          <div><b>3</b><span>reply options<br />har message par</span></div>
+          <div><b>20</b><span>free generations<br />daily</span></div>
+          <div><b>1</b><span>simple dashboard<br />sab kaam ke liye</span></div>
+        </div>
+        <div class="hero-preview" aria-label="Product preview">
+          <div class="preview-header"><span class="avatar-mini">AK</span><div><strong>Customer</strong><small>Online</small></div><span class="dots">•••</span></div>
+          <div class="customer-bubble">Blue shirt M size mein hai? COD bhi chahiye.</div>
+          <div class="ai-label">✦ REPLYPILOT SUGGESTION</div>
+          <div class="business-bubble">Ji 😊 Blue shirt M size availability check kar deta hoon. Apna PIN code share kar dijiye, COD bhi confirm kar denge.</div>
+        </div>
+      </div>
+
+      <div id="authCard" class="auth-card">
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="auth-tab active" data-auth-tab="register">Create account</button>
+          <button type="button" class="auth-tab" data-auth-tab="login">Login</button>
+        </div>
+
+        <form id="registerForm" class="auth-form">
+          <div class="form-heading"><h2>Start free</h2><p>No card required. Launch your workspace.</p></div>
+          <label>Full name<input name="name" autocomplete="name" required minlength="2" maxlength="70" placeholder="Shiva Choudhary" /></label>
+          <label>Business name<input name="businessName" required minlength="2" maxlength="100" placeholder="Shiva Fashion Store" /></label>
+          <label>Business type
+            <select name="industry">
+              <option>Clothing & Fashion</option><option>Beauty & Salon</option><option>Food & Restaurant</option><option>Electronics</option><option>Home Business</option><option>Education</option><option>Services</option><option>Other</option>
+            </select>
+          </label>
+          <label>Email<input type="email" name="email" autocomplete="email" required placeholder="you@example.com" /></label>
+          <label>Password<input type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="72" placeholder="Minimum 8 characters" /></label>
+          <button class="primary-btn" type="submit"><span>Create workspace</span><b>→</b></button>
+          <p class="form-error" data-form-error="register" role="alert"></p>
+          <small class="legal-copy">By creating an account, you agree to use generated text responsibly and verify business facts before sending.</small>
+        </form>
+
+        <form id="loginForm" class="auth-form hidden">
+          <div class="form-heading"><h2>Welcome back</h2><p>Open your ReplyPilot workspace.</p></div>
+          <label>Email<input type="email" name="email" autocomplete="email" required placeholder="you@example.com" /></label>
+          <label>Password<input type="password" name="password" autocomplete="current-password" required placeholder="Your password" /></label>
+          <button class="primary-btn" type="submit"><span>Login to workspace</span><b>→</b></button>
+          <p class="form-error" data-form-error="login" role="alert"></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="trust-strip"><span>🔒 Secure account</span><span>🛡️ Fact-aware replies</span><span>🇮🇳 Hindi + Hinglish</span><span>⚡ Fast copy workflow</span></div>
+  </section>
+
+  <div id="appView" class="app-view hidden">
+    <div id="mobileOverlay" class="mobile-overlay"></div>
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-top">
+        <a class="brand app-brand" href="#" aria-label="ReplyPilot dashboard">
+          <span class="brand-mark">R</span><span><strong>ReplyPilot</strong><small>AI</small></span>
+        </a>
+        <button id="closeSidebar" class="icon-btn mobile-only" type="button" aria-label="Close menu">×</button>
+      </div>
+
+      <nav class="app-nav" aria-label="Workspace navigation">
+        <span class="nav-label">WORKSPACE</span>
+        <button type="button" class="app-nav-item active" data-section="dashboard"><span>⌂</span><b>Dashboard</b></button>
+        <button type="button" class="app-nav-item" data-section="replies"><span>💬</span><b>AI Replies</b></button>
+        <button type="button" class="app-nav-item" data-section="products"><span>▦</span><b>Products</b></button>
+        <button type="button" class="app-nav-item" data-section="captions"><span>✎</span><b>Captions</b></button>
+        <button type="button" class="app-nav-item" data-section="broadcasts"><span>◖</span><b>Broadcasts</b></button>
+        <button type="button" class="app-nav-item" data-section="history"><span>↺</span><b>History</b></button>
+        <span class="nav-label second">ACCOUNT</span>
+        <button type="button" class="app-nav-item" data-section="pricing"><span>◇</span><b>Plans</b><em id="planSideBadge">FREE</em></button>
+        <button type="button" class="app-nav-item" data-section="settings"><span>⚙</span><b>Settings</b></button>
+      </nav>
+
+      <div class="usage-card">
+        <div><span>DAILY USAGE</span><strong><i id="usageCount">0</i>/<i id="usageLimit">20</i></strong></div>
+        <div class="usage-track"><i id="usageBar"></i></div>
+        <p id="usageMessage">You have 20 generations left today.</p>
+        <button type="button" data-section="pricing">Upgrade plan</button>
+      </div>
+
+      <div class="user-chip">
+        <span id="userInitials">SC</span>
+        <div><strong id="sideBusinessName">My Business</strong><small id="sideUserEmail">user@email.com</small></div>
+        <button id="logoutBtn" type="button" title="Logout" aria-label="Logout">↪</button>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="workspace-topbar">
+        <button id="openSidebar" type="button" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+        <div><span id="pageEyebrow">OVERVIEW</span><h1 id="pageTitle">Dashboard</h1></div>
+        <div class="topbar-actions">
+          <span id="aiStatus" class="status-chip"><i></i>Checking AI</span>
+          <button class="top-new-btn" type="button" data-section="replies">＋ New reply</button>
+        </div>
+      </header>
+
+      <div class="workspace-body">
+        <section class="app-section active" data-view="dashboard">
+          <div class="welcome-row">
+            <div><h2 id="welcomeTitle">Good to see you.</h2><p>Here is what your customer communication assistant has done.</p></div>
+            <button class="secondary-btn" type="button" data-section="replies">Generate a reply →</button>
+          </div>
+          <div class="metric-grid">
+            <article class="metric-card"><span>Total generations</span><strong id="metricTotal">0</strong><small>All time</small></article>
+            <article class="metric-card"><span>AI replies</span><strong id="metricReplies">0</strong><small>Customer conversations</small></article>
+            <article class="metric-card"><span>Active products</span><strong id="metricProducts">0</strong><small>Verified product facts</small></article>
+            <article class="metric-card accent"><span>Time saved</span><strong><i id="metricTime">0</i> min</strong><small>Estimated at 3 min each</small></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="surface quick-actions">
+              <div class="surface-heading"><div><span>QUICK START</span><h3>What do you want to create?</h3></div></div>
+              <div class="quick-grid">
+                <button type="button" data-section="replies"><span class="quick-icon">💬</span><div><b>Customer reply</b><small>3 WhatsApp-ready options</small></div><i>→</i></button>
+                <button type="button" data-section="captions"><span class="quick-icon">✎</span><div><b>Instagram caption</b><small>Caption + hashtags</small></div><i>→</i></button>
+                <button type="button" data-section="broadcasts"><span class="quick-icon">◖</span><div><b>Broadcast message</b><small>Offers and updates</small></div><i>→</i></button>
+                <button type="button" data-section="products"><span class="quick-icon">▦</span><div><b>Add product facts</b><small>Reduce wrong information</small></div><i>→</i></button>
+              </div>
+            </article>
+            <article class="surface recent-card">
+              <div class="surface-heading"><div><span>RECENT ACTIVITY</span><h3>Your latest generations</h3></div><button type="button" class="text-btn" data-section="history">View all</button></div>
+              <div id="dashboardRecent" class="recent-list"><div class="empty-mini">Nothing generated yet.</div></div>
+            </article>
+          </div>
+          <article class="safety-banner"><span>🛡️</span><div><b>Verified-facts mode</b><p>ReplyPilot is instructed not to invent price, stock, delivery, discount or policy details. Add your business and product facts for more accurate replies.</p></div><button type="button" data-section="settings">Add facts</button></article>
+        </section>
+
+        <section class="app-section" data-view="replies">
+          <div class="section-intro"><div><span>WHATSAPP ASSISTANT</span><h2>Turn a customer message into 3 replies</h2><p>Paste the message, choose your style, and send the best option.</p></div></div>
+          <div class="generator-layout">
+            <article class="surface generator-form">
+              <div class="number-title"><span>01</span><div><h3>Customer message</h3><p>What did the customer ask?</p></div></div>
+              <label>Message received<textarea id="replyMessage" maxlength="1500" placeholder="Example: Blue shirt M size mein available hai? COD bhi chahiye."></textarea><small><i id="replyCharCount">0</i>/1500</small></label>
+              <div class="sample-chips"><span>Try:</span><button type="button">Price kitni hai?</button><button type="button">COD hai?</button><button type="button">Discount milega?</button></div>
+              <label>Related product<select id="replyProduct"><option value="">No specific product</option></select></label>
+              <label>Extra verified facts <em>Optional</em><textarea id="replyFacts" maxlength="2500" placeholder="Example: COD available above ₹499. Delivery takes 3–5 working days."></textarea></label>
+              <div class="two-fields"><label>Language<select id="replyLanguage"><option value="hinglish">Hinglish</option><option value="hindi">हिंदी</option><option value="english">English</option></select></label><label>Tone<select id="replyTone"><option value="friendly">Friendly</option><option value="professional">Professional</option><option value="premium">Premium</option></select></label></div>
+              <button id="generateRepliesBtn" class="primary-btn generator-btn" type="button"><span>✦ Generate 3 replies</span><b>→</b></button>
+              <p id="replyError" class="inline-error" role="alert"></p>
+            </article>
+            <article class="surface generator-results">
+              <div class="number-title"><span>02</span><div><h3>Ready to send</h3><p>Pick the reply that sounds right.</p></div><em id="replyModeBadge" class="engine-badge">READY</em></div>
+              <div id="replyEmpty" class="result-empty"><span>💬</span><h4>Your replies will appear here</h4><p>ReplyPilot will create three distinct options without guessing missing business facts.</p></div>
+              <div id="replyLoading" class="result-loading hidden"><div><i></i><i></i><i></i></div><h4>Writing safe, useful replies…</h4><p>Checking tone, language and verified details.</p></div>
+              <div id="replyResults" class="reply-results hidden"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="app-section" data-view="products">
+          <div class="section-intro action"><div><span>PRODUCT CATALOG</span><h2>Give AI verified product facts</h2><p>Save price, stock and details so replies become more useful and less likely to guess.</p></div><button id="addProductBtn" class="primary-btn compact" type="button">＋ Add product</button></div>
+          <div class="catalog-toolbar"><div class="search-box">⌕<input id="productSearch" placeholder="Search products or SKU" /></div><span id="productCountLabel">0 products</span></div>
+          <div id="productGrid" class="product-grid"><div class="full-empty"><span>▦</span><h3>No products yet</h3><p>Add your first product with verified price, stock and details.</p><button type="button" class="secondary-btn" data-add-product>＋ Add first product</button></div></div>
+        </section>
+
+        <section class="app-section" data-view="captions">
+          <div class="section-intro"><div><span>INSTAGRAM COPY</span><h2>Create a caption people can understand</h2><p>Generate honest marketing copy, a short version and relevant hashtags.</p></div></div>
+          <div class="generator-layout">
+            <article class="surface generator-form">
+              <div class="number-title"><span>01</span><div><h3>Post details</h3><p>Describe what you are posting.</p></div></div>
+              <label>What is the post about?<textarea id="captionTopic" maxlength="800" placeholder="Example: New summer cotton shirts launched in five colours."></textarea></label>
+              <label>Verified product or offer facts <em>Optional</em><textarea id="captionFacts" maxlength="2500" placeholder="Example: Price starts at ₹799. Sizes S to XL. No discount currently."></textarea></label>
+              <label>Call to action<input id="captionCta" maxlength="120" value="DM to order" placeholder="Example: DM to order" /></label>
+              <div class="two-fields"><label>Language<select id="captionLanguage"><option value="hinglish">Hinglish</option><option value="hindi">हिंदी</option><option value="english">English</option></select></label><label>Tone<select id="captionTone"><option value="friendly">Friendly</option><option value="professional">Professional</option><option value="premium">Premium</option></select></label></div>
+              <button id="generateCaptionBtn" class="primary-btn generator-btn" type="button"><span>✦ Generate caption</span><b>→</b></button>
+              <p id="captionError" class="inline-error" role="alert"></p>
+            </article>
+            <article class="surface generator-results">
+              <div class="number-title"><span>02</span><div><h3>Caption pack</h3><p>Long caption, short caption and hashtags.</p></div><em id="captionModeBadge" class="engine-badge">READY</em></div>
+              <div id="captionEmpty" class="result-empty"><span>✎</span><h4>Your caption will appear here</h4><p>Add concrete facts for more accurate promotional copy.</p></div>
+              <div id="captionLoading" class="result-loading hidden"><div><i></i><i></i><i></i></div><h4>Building your caption pack…</h4></div>
+              <div id="captionResult" class="caption-result hidden"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="app-section" data-view="broadcasts">
+          <div class="section-intro"><div><span>WHATSAPP BROADCAST</span><h2>Announce an offer or update clearly</h2><p>Create a short broadcast that customers can scan and reply to.</p></div></div>
+          <div class="generator-layout">
+            <article class="surface generator-form">
+              <div class="number-title"><span>01</span><div><h3>Campaign details</h3><p>Only include offers that are actually available.</p></div></div>
+              <label>Offer or update<textarea id="broadcastOffer" maxlength="1000" placeholder="Example: Weekend sale with 15% off selected shirts."></textarea></label>
+              <label>Audience<input id="broadcastAudience" maxlength="200" value="existing customers" placeholder="Example: existing customers" /></label>
+              <label>Expiry or deadline <em>Optional</em><input id="broadcastExpiry" maxlength="120" placeholder="Example: Sunday, 10 PM" /></label>
+              <label>Verified facts <em>Optional</em><textarea id="broadcastFacts" maxlength="2500" placeholder="Example: Offer applies only to selected shirts and cannot be combined with other coupons."></textarea></label>
+              <div class="two-fields"><label>Language<select id="broadcastLanguage"><option value="hinglish">Hinglish</option><option value="hindi">हिंदी</option><option value="english">English</option></select></label><label>Tone<select id="broadcastTone"><option value="friendly">Friendly</option><option value="professional">Professional</option><option value="premium">Premium</option></select></label></div>
+              <button id="generateBroadcastBtn" class="primary-btn generator-btn" type="button"><span>✦ Generate broadcast</span><b>→</b></button>
+              <p id="broadcastError" class="inline-error" role="alert"></p>
+            </article>
+            <article class="surface generator-results">
+              <div class="number-title"><span>02</span><div><h3>Broadcast message</h3><p>Copy it or open WhatsApp.</p></div><em id="broadcastModeBadge" class="engine-badge">READY</em></div>
+              <div id="broadcastEmpty" class="result-empty"><span>◖</span><h4>Your broadcast will appear here</h4><p>Clear facts create better customer trust.</p></div>
+              <div id="broadcastLoading" class="result-loading hidden"><div><i></i><i></i><i></i></div><h4>Writing your announcement…</h4></div>
+              <div id="broadcastResult" class="broadcast-result hidden"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="app-section" data-view="history">
+          <div class="section-intro action"><div><span>CONTENT LIBRARY</span><h2>Everything you generated</h2><p>Reuse, copy or remove your previous replies and marketing copy.</p></div><select id="historyFilter" class="small-select"><option value="">All types</option><option value="reply">Replies</option><option value="caption">Captions</option><option value="broadcast">Broadcasts</option></select></div>
+          <div id="historyList" class="history-list"><div class="full-empty"><span>↺</span><h3>No history yet</h3><p>Your generated content will be saved here.</p></div></div>
+        </section>
+
+        <section class="app-section" data-view="pricing">
+          <div class="section-intro centered"><div><span>SIMPLE PRICING</span><h2>Start free. Upgrade when it saves you time.</h2><p>One business workspace, no confusing token calculations.</p></div></div>
+          <div class="pricing-grid">
+            <article class="price-card"><span class="plan-name">FREE</span><h3>₹0 <small>/ month</small></h3><p>For testing the workflow.</p><ul><li>20 generations per day</li><li>Replies, captions and broadcasts</li><li>Product catalog</li><li>Generation history</li><li>Hindi, English and Hinglish</li></ul><button type="button" class="secondary-btn full" disabled>Current free plan</button></article>
+            <article class="price-card featured"><div class="popular-tag">MOST USEFUL</div><span class="plan-name">PRO</span><h3>₹199 <small>/ month</small></h3><p>For businesses replying every day.</p><ul><li>500 generations per day</li><li>All free features</li><li>Priority generation limits</li><li>Longer business context</li><li>Future team features</li></ul><button id="upgradeBtn" type="button" class="primary-btn full"><span>Upgrade to Pro</span><b>→</b></button><small id="billingNote">Secure payment via Razorpay when configured.</small></article>
+          </div>
+          <article class="pricing-note"><b>Important:</b> A successful payment is verified on the server before the Pro plan is activated. Configure Razorpay test keys first, test the flow, and use live keys only after your business account is ready.</article>
+        </section>
+
+        <section class="app-section" data-view="settings">
+          <div class="section-intro"><div><span>BUSINESS SETTINGS</span><h2>Teach ReplyPilot how your business works</h2><p>These verified facts are included when generating content.</p></div></div>
+          <form id="settingsForm" class="surface settings-form">
+            <div class="settings-group"><div><h3>Profile</h3><p>Your personal and workspace details.</p></div><div class="settings-fields"><label>Your name<input id="settingsName" required minlength="2" maxlength="70" /></label><label>Business name<input id="settingsBusiness" required minlength="2" maxlength="100" /></label><label>Business type<input id="settingsIndustry" required minlength="2" maxlength="80" /></label></div></div>
+            <div class="settings-divider"></div>
+            <div class="settings-group"><div><h3>Writing defaults</h3><p>Used automatically in generator forms.</p></div><div class="settings-fields two"><label>Default language<select id="settingsLanguage"><option value="hinglish">Hinglish</option><option value="hindi">हिंदी</option><option value="english">English</option></select></label><label>Default tone<select id="settingsTone"><option value="friendly">Friendly</option><option value="professional">Professional</option><option value="premium">Premium</option></select></label></div></div>
+            <div class="settings-divider"></div>
+            <div class="settings-group"><div><h3>Verified business facts</h3><p>Policies and facts that are generally true for your business.</p></div><div class="settings-fields"><label>Business context<textarea id="settingsContext" maxlength="3000" placeholder="Example: We deliver across India. COD is available for orders above ₹499. Returns are accepted within 7 days for unused products."></textarea><small>Do not add facts that change daily, such as current stock. Save those inside Products.</small></label></div></div>
+            <div class="settings-actions"><p id="settingsMessage" role="status"></p><button class="primary-btn compact" type="submit">Save settings</button></div>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div id="productModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <form id="productForm" class="modal-card">
+      <div class="modal-heading"><div><span>VERIFIED PRODUCT</span><h2 id="productModalTitle">Add product</h2></div><button type="button" class="icon-btn" data-close-modal aria-label="Close">×</button></div>
+      <input type="hidden" id="productId" />
+      <label>Product name<input id="productName" required minlength="2" maxlength="120" placeholder="Blue Cotton Shirt" /></label>
+      <div class="two-fields"><label>SKU <em>Optional</em><input id="productSku" maxlength="60" placeholder="SHIRT-BLU-01" /></label><label>Price <em>Optional</em><input id="productPrice" maxlength="80" placeholder="₹899" /></label></div>
+      <label>Stock or availability <em>Optional</em><input id="productStock" maxlength="80" placeholder="Sizes S–XL available" /></label>
+      <label>Other verified details <em>Optional</em><textarea id="productDetails" maxlength="1200" placeholder="100% cotton, regular fit, blue colour, machine washable."></textarea></label>
+      <label id="productActiveRow" class="checkbox-row hidden"><input id="productActive" type="checkbox" checked /><span>Product is active and can be used by AI</span></label>
+      <p id="productError" class="inline-error" role="alert"></p>
+      <div class="modal-actions"><button type="button" class="secondary-btn" data-close-modal>Cancel</button><button type="submit" class="primary-btn compact">Save product</button></div>
+    </form>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">Copied</div>
+  <script src="/app.js"></script>
+</body>
+</html>
